@@ -1,0 +1,99 @@
+*{
+text-align: center;
+color:white;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-weight: lighter;
+font-style: italic;
+}
+body{
+background-color: black; 
+
+}
+.tagline{
+font-size: xx-large;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-style: normal;
+font-weight: bold;
+color:azure;
+padding: 10px;
+}
+.container{
+display: flex; /* Activate Flexbox */
+padding: 0px;
+background-color: rgb(73, 62, 48);
+margin: -26px;
+}
+.item{
+color: white;
+padding: 10px;
+margin: 10px;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-style: normal;
+font-weight: bold;
+margin-right: 30px;
+}
+.content{
+font-size: small;   
+line-height: 1.8;
+letter-spacing: 2px;
+text-align: justify;
+margin: 50px;
+}
+.container2{
+display: flex; /* Activate Flexbox */
+padding: 120px;
+color: black;
+margin-top: -270px;
+}
+.img{
+padding: 100px;
+margin: 120px;
+width: 50px; 
+justify-content: center;
+transition: color 0.3 ease-in;
+}
+.container3{
+display: flex; /* Activate Flexbox */ 
+padding: 10px;  
+margin: 200px;
+text-align: center;
+margin-left: -137px;
+}
+.container4{
+display: flex; /* Activate Flexbox */ 
+padding: 10px;  
+margin-top: -215px;
+text-align: center;
+margin-left: 350px;
+}
+.container5{
+display: flex; /* Activate Flexbox */ 
+padding: 10px;  
+margin-top: -10px;
+text-align: center;
+margin-left: 840px;
+}
+.word{
+text-align: left;
+margin-top: -510px;
+color: grey;
+font-style: normal;
+padding: 95px;
+margin-left: 263px;
+}
+.box{
+background-color: rgb(41, 35, 28);
+padding: 50px;
+}
+.item{
+align-items: baseline;
+}
+.item1{
+position: absolute;
+margin-left: 600px;
+background-color: black;
+padding: 10px;
+font-style: normal;
+font-style: italic;
+}
+
